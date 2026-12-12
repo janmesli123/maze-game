@@ -1,0 +1,6 @@
+[
+  { "name": "1-play.jpg", "path": "/?shot=play&seed=99" },
+  { "name": "2-title.jpg", "path": "/?shot=title&seed=7" },
+  { "name": "3-deep.jpg", "path": "/?shot=deep&seed=7" },
+  { "name": "4-win.jpg", "path": "/?shot=win&seed=7" }
+]
